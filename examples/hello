@@ -1,0 +1,4 @@
+#!/usr/bin/env mojor
+
+def main():
+    print("Hello, world!")
