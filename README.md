@@ -1,5 +1,7 @@
 # mojor: single-file Nim runner
 
+**NOTICE** This app has been merged into my multi-language app -- https://github.com/bdombro/shebangsy
+
 **mojor** runs a Mojo source file like a script: shebang, `chmod +x`, run. It can **skip recompiling** when nothing important changed, **install Mojo/Python packages** for you, and **paper over** filenames that are not valid Mojo module names.
 
 **Supported platforms:** macOS and Linux (POSIX). Windows is not supported.
